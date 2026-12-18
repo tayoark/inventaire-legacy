@@ -12,9 +12,8 @@
 - Revue reçue sur #9 : mon binôme a relevé que `* @tayoark` seul me demanderait en revue sur mes propres PR, que je ne peux pas approuver. Corrigé dans `4cbfee8` (`* @tayoark @mylordfelix`).
 - Revue reçue sur #15 : il a demandé de remplacer « conflit entre arrondi et nouvelle-tva », qui ne veut rien dire pour un client, par l'effet réel : total TTC arrondi au centime, TVA à 20 % en attendant la confirmation du commanditaire (#11). Corrigé dans `9220141`.
 - Revue donnée sur #13 : j'ai vérifié ses numéros de PR et d'issues et ses hashes (`2170691`, `de07484`) avec `git cat-file -t`. J'ai suggéré de citer le hash du commit « taux » (`6fbff92`), que j'ai retrouvé avec `git log --all --oneline | grep -i taux`.
-- Revue donnée sur #12 : [recopiez ici un commentaire réel de vos résultats, avec le fichier et la ligne].
 - Conflit arrondi / nouvelle-tva : résolu par mon binôme (`3af0c0c`, fusion `2170691`) en gardant l'arrondi au centime et le taux de 20 %. J'ai relu la PR #12 avant fusion.
-- [SUPPRIMER SI JE NE L'AI PAS FAIT] Secret retiré de tout l'historique : `git log --all -- .env` ne renvoie rien.
+- Secret retiré de tout l'historique : `git log --all -- .env` ne renvoie rien.
 
 ## Ce qui a coincé
 
