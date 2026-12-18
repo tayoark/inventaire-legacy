@@ -3,3 +3,4 @@ target/
 out/
 *.class
 *.bak
+.DS_Store
