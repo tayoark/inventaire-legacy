@@ -11,7 +11,7 @@ Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 - Journal de bord (`journal.md`) et audit du dépôt (`AUDIT.md`)
 
 ### Modifié
-- Résolution du conflit entre `arrondi` et `nouvelle-tva` (#12)
+- Le total TTC est désormais arrondi au centime ; le taux de TVA reste à 20 % en attendant la confirmation du commanditaire (#11, #12)
 - Identités du même développeur (Marc Durand) unifiées via `.mailmap`
 - `.DS_Store` ajouté au `.gitignore`
 
