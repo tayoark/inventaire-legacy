@@ -6,11 +6,11 @@
 
 
 
-\## Branche morte test-marc (issue #6)
+## Branche morte test-marc (issue #6)
 
-\- git log main..test-marc : un seul commit, 70ae36f « wip ».
+- git log main..test-marc : un seul commit, 70ae36f « wip ».
 
-\- Son contenu : une ligne `// essai` ajoutée à la fin de Stock.java, sans aucun effet sur le code.
+- Son contenu : une ligne `// essai` ajoutée à la fin de Stock.java, sans aucun effet sur le code.
 
-\- Conclusion : rien à récupérer, la branche peut être supprimée en local et sur GitHub.
+- Conclusion : rien à récupérer, la branche peut être supprimée en local et sur GitHub.
 
