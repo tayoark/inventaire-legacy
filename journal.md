@@ -12,3 +12,15 @@
 
 \- À mon avis, il faut garder l'arrondi (correction technique) et appliquer le taux confirmé par le commanditaire. 16h48
 
+
+## J3 – Ce que j'ai vu
+CONFLICT (content): Merge conflict in src/Panier.java
+<<<<<<< HEAD
+        return Math.round(total * 1.20 * 100) / 100.0;
+=======
+        return total * 1.055;
+>>>>>>> origin/nouvelle-tva
+
+- Prédiction confirmée : conflit sur la ligne return de totalTtc().
+- Résolution : je garde l'arrondi au centime et le taux de 20 %. Le passage à 5,5 % n'est justifié nulle part. La confirmation du taux est demandée au commanditaire dans une issue séparée.
+- Vérification : javac compile, java Panier affiche 18.6.
